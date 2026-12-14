@@ -1,6 +1,6 @@
 # Norman Atlas
 
-> Norman Atlas is a French pianist and composer of neo-classical piano music, between modern classical, ambient and film score. His first single, "Wind from the Sahara", is released on January 8, 2027.
+> Norman Atlas is a pianist and composer of neo-classical piano music, between modern classical, ambient and film score. His first single, "Wind from the Sahara", is released on January 8, 2027.
 
 ## Biography
 
@@ -31,4 +31,4 @@
 
 ## En français
 
-Norman Atlas est un pianiste et compositeur français de musique néo-classique pour piano. Formé au piano classique, puis au jazz, il a écrit de nombreuses pièces pour piano solo et composé des habillages sonores d'émissions de télévision. Premier titre : « Wind from the Sahara », sortie le 8 janvier 2027.
+Norman Atlas est un pianiste et compositeur de musique néo-classique pour piano. Formé au piano classique, puis au jazz, il a écrit de nombreuses pièces pour piano solo et composé des habillages sonores d'émissions de télévision. Premier titre : « Wind from the Sahara », sortie le 8 janvier 2027.
